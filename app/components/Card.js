@@ -1,0 +1,21 @@
+
+import Image from "next/image";
+import styles from "./Card.module.css";
+import LikeButton from "./LikeButtons";
+
+export default function Card({ name, blurb, rating, emoji, image }) {
+  return (
+    <article className={styles.card}>
+      {image ? (
+        <Image src={image} alt={"you are missing out😅"} width={240} height={140} />
+      ) : (
+        <div className={styles.emoji}>{emoji}</div>
+      )}
+      <LikeButton/>
+      <h2>{name}</h2>
+      <p>{blurb}</p>
+      <p className={styles.stars}>{"⭐".repeat(rating)}</p>
+  
+    </article>
+  );
+}
