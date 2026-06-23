@@ -13,7 +13,7 @@ export default function RootLayout({ children }) {
         <Nav />
         {children}
         <footer style={{ marginTop: "3rem", textAlign: "center", color: "#888" }}>
-          Built with Amondi 💙
+          Built by Amondi 💙
         </footer>
       </body>
     </html>

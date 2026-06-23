@@ -1,0 +1,31 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #111;
+  border-bottom: 2px solid #f5a623;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #f5a623;
+  letter-spacing: 1px;
+}
+
+.links {
+  display: flex;
+  gap: 2rem;
+}
+
+.link {
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.link:hover {
+  color: #f5a623;
+}
